@@ -1,29 +1,24 @@
-import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
-import Home from "./pages/Home";
-import Products from "./pages/Products";
-import Developers from "./pages/Developers";
-import Contact from "./pages/Contact";
-import SignIn from "./pages/Login";
-import ForgotPassword from "./pages/ForgotPassword";
-import SignUp from "./pages/Register";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-import ApiDocs from "./pages/ApiDocs";
-import Sdks from "./pages/Sdks";
-import JavaScriptDocs from "./pages/JavaScriptDocs";
-import PythonDocs from "./pages/PythonDocs";
-import JavaDocs from "./pages/JavaDocs";
+import Home from "./pages/Home"; 
+import Products from "./pages/Products"; 
+import Developers from "./pages/Developers"; 
+import Contact from "./pages/Contact"; 
+import SignIn from "./pages/Login"; 
+import ForgotPassword from "./pages/ForgotPassword"; 
+import SignUp from "./pages/Register"; 
+import Navbar from "./components/Navbar"; 
+import Footer from "./components/Footer"; 
+import ApiDocs from "./pages/ApiDocs"; 
+import Sdks from "./pages/Sdks"; 
+import JavaScriptDocs from "./pages/JavaScriptDocs"; 
+import PythonDocs from "./pages/PythonDocs"; 
+import JavaDocs from "./pages/JavaDocs"; 
 import Tutorials from "./pages/Tutorials";
-
 function App() {
   return (
-    <Router>
+    <Router basename="/my-project">
       <Navbar />
       <Routes>
-        {/* Redirect / → /my-project */}
-        <Route path="/" element={<Navigate to="/my-project" replace />} />
-
         <Route path="/my-project" element={<Home />} />
         <Route path="/products" element={<Products />} />
         <Route path="/developers" element={<Developers />} />
@@ -37,7 +32,7 @@ function App() {
         <Route path="/signin" element={<SignIn />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
-        </Routes>
+      </Routes>
       <Footer />
     </Router>
   );
