@@ -1,0 +1,10 @@
+    export default {
+      content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx,vue,svelte}", // Adjust based on your project structure
+      ],
+      theme: {
+        extend: {},
+      },
+      plugins: [],
+    };
