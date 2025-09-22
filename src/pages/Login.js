@@ -32,7 +32,7 @@ function Login() {
       setUser(storedUser);
 
       // Redirect to Home
-      navigate("/my-project");
+      navigate("/");
     } else {
       setError("⚠️ Invalid email or password");
     }

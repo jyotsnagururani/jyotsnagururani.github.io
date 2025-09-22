@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home"; 
 import Products from "./pages/Products"; 
 import Developers from "./pages/Developers"; 
@@ -14,12 +14,13 @@ import JavaScriptDocs from "./pages/JavaScriptDocs";
 import PythonDocs from "./pages/PythonDocs"; 
 import JavaDocs from "./pages/JavaDocs"; 
 import Tutorials from "./pages/Tutorials";
+
 function App() {
   return (
-    <Router basename="/my-project">
+    <Router>
       <Navbar />
       <Routes>
-        <Route path="/my-project" element={<Home />} />
+        <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products />} />
         <Route path="/developers" element={<Developers />} />
         <Route path="/developers/api-docs" element={<ApiDocs />} />

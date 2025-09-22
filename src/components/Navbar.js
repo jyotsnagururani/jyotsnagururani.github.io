@@ -22,7 +22,7 @@ function Navbar() {
   function handleLogout() {
     localStorage.removeItem("user");
     setUser(null);
-    navigate("/my-project");
+    navigate("/");
   }
 
   return (
@@ -30,7 +30,7 @@ function Navbar() {
       <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
         <div className="text-2xl font-bold text-indigo-600">SoftDef</div>
         <nav className="hidden md:flex gap-6">
-          <Link to="/my-project" className="hover:text-indigo-600">Home</Link>
+          <Link to="/" className="hover:text-indigo-600">Home</Link>
           <Link to="/products" className="hover:text-indigo-600">Products</Link>
           <Link to="/developers" className="hover:text-indigo-600">Developers</Link>
           <Link to="/contact" className="hover:text-indigo-600">Contact</Link>

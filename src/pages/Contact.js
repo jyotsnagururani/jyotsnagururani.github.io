@@ -11,7 +11,7 @@ function Contact() {
 
     // Redirect after 3 seconds
     setTimeout(() => {
-      navigate("/my-project");
+      navigate("/");
     }, 3000);
   };
 
